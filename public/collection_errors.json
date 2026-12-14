@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T14:36:03.417939+00:00",
-  "run_id": "49114910145-1",
+  "generated_at": "2026-12-14T07:35:33.276106+00:00",
+  "run_id": "49226716396-1",
   "stores": {
     "amazon": {
       "checkpoint_at": "2026-11-11T06:12:41.783987+00:00",
@@ -29,7 +29,7 @@
       "transport_diagnostic": null
     },
     "ark": {
-      "checkpoint_at": "2026-12-13T14:07:51.623253+00:00",
+      "checkpoint_at": "2026-12-14T07:09:19.364120+00:00",
       "discovery_gaps": [
         {
           "first_seen_at": "2026-10-30T15:05:35.164211+00:00",
@@ -65,11 +65,11 @@
           "browser": {},
           "http": {}
         },
-        "run_id": "49114910145-1",
+        "run_id": "49226716396-1",
         "scope": "current_client_instance; redirects_and_browser_subresources_excluded",
-        "started_at": "2026-12-13T14:07:33.835966+00:00"
+        "started_at": "2026-12-14T07:09:02.156366+00:00"
       },
-      "run_id": "49114910145-1",
+      "run_id": "49226716396-1",
       "status": "partial",
       "transport_diagnostic": null
     },
@@ -185,7 +185,7 @@
       "transport_diagnostic": null
     },
     "dospara": {
-      "checkpoint_at": "2026-12-13T13:31:09.405143+00:00",
+      "checkpoint_at": "2026-12-14T06:32:39.669187+00:00",
       "discovery_gaps": [],
       "errors": [],
       "http_evidence": {
@@ -202,11 +202,11 @@
             "200": 113
           }
         },
-        "run_id": "49114910145-1",
+        "run_id": "49226716396-1",
         "scope": "current_client_instance; redirects_and_browser_subresources_excluded",
-        "started_at": "2026-12-13T13:27:11.670782+00:00"
+        "started_at": "2026-12-14T06:28:43.725487+00:00"
       },
-      "run_id": "49114910145-1",
+      "run_id": "49226716396-1",
       "status": "complete",
       "transport_diagnostic": null
     },
@@ -248,18 +248,28 @@
       "transport_diagnostic": null
     },
     "koubou": {
-      "checkpoint_at": "2026-12-13T14:31:49.786008+00:00",
+      "checkpoint_at": "2026-12-14T07:35:33.091619+00:00",
       "discovery_gaps": [],
       "errors": [
         {
           "affected_tasks": 1,
           "reason": "http_404",
-          "url": "https://www.pc-koubou.jp/products/detail.php?product_id=1136909"
+          "url": "https://www.pc-koubou.jp/products/detail.php?product_id=1240237"
         },
         {
           "affected_tasks": 1,
           "reason": "http_404",
-          "url": "https://www.pc-koubou.jp/products/detail.php?product_id=1171469"
+          "url": "https://www.pc-koubou.jp/products/detail.php?product_id=1157527"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "http_404",
+          "url": "https://www.pc-koubou.jp/products/detail.php?product_id=1277364"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "http_404",
+          "url": "https://www.pc-koubou.jp/products/detail.php?product_id=1264744"
         }
       ],
       "http_evidence": {
@@ -267,58 +277,70 @@
           "browser": {},
           "http": {}
         },
-        "failure_observations": 0,
-        "failure_samples": [],
+        "failure_observations": 1,
+        "failure_samples": [
+          {
+            "host": "www.pc-koubou.jp",
+            "method": "http",
+            "observed_at": "2026-12-14T07:26:02.993669+00:00",
+            "retry_after": {
+              "kind": "absent"
+            },
+            "status": 404,
+            "url_sha256": "2712de9a939d5735ebbf196b2ca75358cc2fa359fad24da8948054ed9bd4b974"
+          }
+        ],
         "omitted_failure_samples": 0,
         "response_status_counts": {
           "browser": {
             "200": 23
           },
           "http": {
-            "200": 75
+            "200": 83,
+            "404": 1
           }
         },
-        "run_id": "49114910145-1",
+        "run_id": "49226716396-1",
         "scope": "current_client_instance; redirects_and_browser_subresources_excluded",
-        "started_at": "2026-12-13T14:07:33.764491+00:00"
+        "started_at": "2026-12-14T07:09:02.008852+00:00"
       },
-      "run_id": "49114910145-1",
-      "status": "complete",
+      "run_id": "49226716396-1",
+      "status": "partial",
       "transport_diagnostic": null
     },
     "sofmap": {
-      "checkpoint_at": "2026-12-13T14:36:03.155851+00:00",
+      "checkpoint_at": "2026-12-14T07:34:29.752708+00:00",
       "discovery_gaps": [],
       "errors": [
         {
           "affected_tasks": 1,
-          "reason": "product_error_page",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102437810"
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=22172194"
         },
         {
           "affected_tasks": 1,
-          "reason": "product_error_page",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102361561"
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101235604"
         },
         {
           "affected_tasks": 1,
-          "reason": "product_error_page",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102192180"
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101294435"
         },
         {
           "affected_tasks": 1,
-          "reason": "product_error_page",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102011067"
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101884741"
         },
         {
           "affected_tasks": 1,
-          "reason": "product_error_page",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102361556"
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=100820900"
         },
         {
           "affected_tasks": 1,
-          "reason": "product_error_page",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415176035"
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102011064"
         },
         {
           "affected_tasks": 1,
@@ -333,7 +355,7 @@
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102218052"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=415498861"
         },
         {
           "affected_tasks": 1,
@@ -343,7 +365,17 @@
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102218052"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=415359678"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=24809292"
         },
         {
           "affected_tasks": 1,
@@ -356,9 +388,14 @@
           "url": "https://www.sofmap.com/product_detail.aspx?sku=102377518"
         },
         {
-          "affected_tasks": 1,
+          "affected_tasks": 2,
           "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=102296081"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101825954"
         },
         {
           "affected_tasks": 1,
@@ -374,6 +411,56 @@
           "affected_tasks": 1,
           "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=101580186"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102441675"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101400211"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101745012"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102441674"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=100823640"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102077355"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=24105095"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101210648"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=415222780"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=100551046"
         },
         {
           "affected_tasks": 1,
@@ -411,7 +498,7 @@
           "url": "https://www.sofmap.com/product_detail.aspx?sku=101852291"
         },
         {
-          "affected_tasks": 1,
+          "affected_tasks": 2,
           "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=102296079"
         },
@@ -463,11 +550,6 @@
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415500237"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=101611618"
         },
         {
@@ -479,11 +561,6 @@
           "affected_tasks": 1,
           "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=101559790"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101927374"
         },
         {
           "affected_tasks": 1,
@@ -503,12 +580,17 @@
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102361555"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=415284482"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415284482"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=415500237"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "page_access_restricted",
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101927374"
         },
         {
           "affected_tasks": 1,
@@ -543,17 +625,7 @@
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415340672"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=415145703"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101236699"
         },
         {
           "affected_tasks": 1,
@@ -564,11 +636,6 @@
           "affected_tasks": 1,
           "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=102029199"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415277113"
         },
         {
           "affected_tasks": 1,
@@ -588,37 +655,7 @@
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=100823642"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101669716"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=415469478"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=100823637"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101521437"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101885240"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102029788"
         },
         {
           "affected_tasks": 1,
@@ -626,44 +663,9 @@
           "url": "https://www.sofmap.com/product_detail.aspx?sku=415251595"
         },
         {
-          "affected_tasks": 2,
+          "affected_tasks": 1,
           "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=102012198"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102057313"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101235606"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415196389"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102015855"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101393495"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101306181"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102372494"
         },
         {
           "affected_tasks": 1,
@@ -679,11 +681,6 @@
           "affected_tasks": 1,
           "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=101891611"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415303211"
         },
         {
           "affected_tasks": 1,
@@ -718,11 +715,6 @@
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=100823641"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=101901679"
         },
         {
@@ -753,11 +745,6 @@
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101306180"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=102078885"
         },
         {
@@ -769,11 +756,6 @@
           "affected_tasks": 1,
           "reason": "page_access_restricted",
           "url": "https://www.sofmap.com/product_detail.aspx?sku=101437876"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415448036"
         },
         {
           "affected_tasks": 1,
@@ -798,172 +780,167 @@
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415472378"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101559407"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415472383"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102081270"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415472384"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=100793754"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415476625"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101178219"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415477740"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101385089"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415477765"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102236087"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415480492"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101243208"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415483291"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=415375426"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415483341"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=20501559"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415484335"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101210646"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415502804"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102070381"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415511914"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101590625"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102063618"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=100629043"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102372512"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102366251"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101646474"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102371201"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102132318"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=24991651"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102194859"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=23010014"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102350534"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102380993"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102350535"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102365149"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102126909"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101546331"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102236086"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102350532"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102371202"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101827939"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101533263"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=23846757"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102037204"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101320542"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101988636"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102188152"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101937805"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101553002"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102372508"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102296102"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102126420"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102066568"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102037723"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102354294"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102350512"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102037722"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102350515"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=21139194"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102366249"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101558426"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102066566"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102376959"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=21139196"
         },
         {
           "affected_tasks": 1,
@@ -973,212 +950,227 @@
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101236831"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101446173"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102076922"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102096341"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101243210"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=100998065"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=100925330"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=100842782"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=414925878"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101212035"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415354802"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101731322"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102091533"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=24969067"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101927512"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=19003428"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101376597"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101483637"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=24514920"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101358000"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101552574"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101059741"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=100868766"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101211064"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=19388862"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=100985673"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=11213895"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=23939096"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101515055"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101210722"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=24182433"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101852161"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=11661105"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101210723"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=18678525"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=24106543"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101984345"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=25315779"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102192254"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=24492331"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102194846"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101521292"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102194848"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=11661102"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101782120"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=25224817"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102191155"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101490794"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=11213896"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102194863"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102347877"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102131587"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=25362799"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102191154"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101992655"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102021347"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102076923"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102076408"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=23789871"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102012199"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101212036"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101987653"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101236830"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102012200"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101918347"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101691685"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101787024"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=20906411"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101555592"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101555591"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102012771"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101868712"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=102067636"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102012770"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=415504150"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=101359679"
         },
         {
           "affected_tasks": 1,
           "reason": "page_access_restricted",
-          "url": "https://www.sofmap.com/product_detail.aspx?sku=101188295"
+          "url": "https://www.sofmap.com/product_detail.aspx?sku=102007810"
         },
         {
           "affected_tasks": 1,
           "reason": "http_403",
-          "url": "https://www.sofmap.com/search_result.aspx?keyword=4571414155625"
+          "url": "https://www.sofmap.com/search_result.aspx?keyword=4580181854976"
         },
         {
           "affected_tasks": 1,
           "reason": "http_403",
-          "url": "https://www.sofmap.com/search_result.aspx?keyword=4573596881842"
+          "url": "https://www.sofmap.com/search_result.aspx?keyword=0409174408016"
         },
         {
           "affected_tasks": 1,
           "reason": "http_403",
-          "url": "https://www.sofmap.com/search_result.aspx?keyword=4541995039331"
+          "url": "https://www.sofmap.com/search_result.aspx?keyword=6933412729648"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "http_403",
+          "url": "https://www.sofmap.com/search_result.aspx?keyword=0409092913012"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "http_403",
+          "url": "https://www.sofmap.com/search_result.aspx?keyword=4573615591493"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "http_403",
+          "url": "https://www.sofmap.com/search_result.aspx?keyword=4573615591523"
         },
         {
           "affected_tasks": 1,
@@ -1188,52 +1180,52 @@
         {
           "affected_tasks": 1,
           "reason": "http_403",
-          "url": "https://www.sofmap.com/search_result.aspx?keyword=4573596883839"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "http_403",
           "url": "https://www.sofmap.com/search_result.aspx?keyword=ADATA+CORE+REACTOR+II+COREREACTORII850G-WHCJP+%28ATX+850W+%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%29"
         },
         {
           "affected_tasks": 1,
           "reason": "http_403",
+          "url": "https://www.sofmap.com/search_result.aspx?keyword=0409175140014"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "comparison_search_response_unverified",
           "url": "https://www.sofmap.com/search_result.aspx?keyword=ASUS+ROG+Rapture+GT-BE19000AI+%28%E3%83%88%E3%83%A9%E3%82%A4%E3%83%90%E3%83%B3%E3%83%89%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29"
         },
         {
           "affected_tasks": 1,
-          "reason": "http_403",
+          "reason": "comparison_search_response_unverified",
           "url": "https://www.sofmap.com/search_result.aspx?keyword=AOC+Q27G4ZC%2F11+%2827%E3%82%A4%E3%83%B3%E3%83%81%E3%83%AF%E3%82%A4%E3%83%89+WQHD275Hz%2FFHD360Hz+IPS%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC+%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%29+%E3%83%89%E3%82%B9%E3%83%91%E3%83%A9%E9%99%90%E5%AE%9A%E3%83%A2%E3%83%87%E3%83%AB"
         },
         {
           "affected_tasks": 1,
           "reason": "http_403",
-          "url": "https://www.sofmap.com/search_result.aspx?keyword=4526541053276"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "comparison_search_response_unverified",
-          "url": "https://www.sofmap.com/search_result.aspx?keyword=ASRock%EF%BC%88%E3%82%A2%E3%82%B9%E3%83%AD%E3%83%83%E3%82%AF%EF%BC%89+B760+Pro+RS+WiFi+White+%28B760+1700+ATX%29+%E3%83%89%E3%82%B9%E3%83%91%E3%83%A9%E9%99%90%E5%AE%9A%E3%83%A2%E3%83%87%E3%83%AB"
-        },
-        {
-          "affected_tasks": 1,
-          "reason": "comparison_search_response_unverified",
-          "url": "https://www.sofmap.com/search_result.aspx?keyword=MONTECH+KING+45+White+%28ATX+%E3%82%AC%E3%83%A9%E3%82%B9+%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%29"
+          "url": "https://www.sofmap.com/search_result.aspx?keyword=0409175780012"
         },
         {
           "affected_tasks": 1,
           "reason": "http_403",
-          "url": "https://www.sofmap.com/search_result.aspx?keyword=6933412729211"
+          "url": "https://www.sofmap.com/search_result.aspx?keyword=0409093063013"
         },
         {
           "affected_tasks": 1,
           "reason": "http_403",
-          "url": "https://www.sofmap.com/search_result.aspx?keyword=0199291013186"
+          "url": "https://www.sofmap.com/search_result.aspx?keyword=4719331772321"
         },
         {
           "affected_tasks": 1,
           "reason": "http_403",
-          "url": "https://www.sofmap.com/search_result.aspx?keyword=0406620200019"
+          "url": "https://www.sofmap.com/search_result.aspx?keyword=4537694373029"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "http_403",
+          "url": "https://www.sofmap.com/search_result.aspx?keyword=0409093011014"
+        },
+        {
+          "affected_tasks": 1,
+          "reason": "http_403",
+          "url": "https://www.sofmap.com/search_result.aspx?keyword=MONTECH+GF120+ARGB+PWM+White+3+in+1+Pack"
         }
       ],
       "http_evidence": {
@@ -1241,43 +1233,43 @@
           "browser": {},
           "http": {}
         },
-        "failure_observations": 87,
+        "failure_observations": 90,
         "failure_samples": [
           {
             "host": "www.sofmap.com",
             "method": "http",
-            "observed_at": "2026-12-13T14:10:42.379448+00:00",
+            "observed_at": "2026-12-14T07:17:57.282170+00:00",
             "retry_after": {
               "kind": "absent"
             },
             "status": 403,
-            "url_sha256": "f900dc194ca71298b7e9cc9306a11b177e903278df89272a6cb9333da7071fcb"
+            "url_sha256": "51dd9045f14dbc86ec3c012ff7c259de9684d9833f9edf825b11a125193da826"
           },
           {
             "host": "www.sofmap.com",
             "method": "http",
-            "observed_at": "2026-12-13T14:10:44.438778+00:00",
+            "observed_at": "2026-12-14T07:17:59.101009+00:00",
             "retry_after": {
               "kind": "absent"
             },
             "status": 403,
-            "url_sha256": "e2ec282b65ae68c1c0ab8ccf14f6d34f69211913a6fe34831b836667be8e640b"
+            "url_sha256": "0ca1cb4e3184a56b0dbbf06aa92dbff979bc95640e88bd9702648ae5fb4f4b2f"
           },
           {
             "host": "www.sofmap.com",
-            "host_retry_at_epoch_seconds": 1797171346.4332106,
+            "host_retry_at_epoch_seconds": 1797232981.0375876,
             "method": "http",
-            "observed_at": "2026-12-13T14:10:46.433222+00:00",
+            "observed_at": "2026-12-14T07:18:01.037600+00:00",
             "retry_after": {
               "kind": "absent"
             },
             "status": 403,
-            "url_sha256": "600be6f7c9fa6afbae65a84e2c7a051b65c68796070c0abc02c68655fd2743b1"
+            "url_sha256": "0a9698e18a851bd4ff96b0df2aab201e2ec74423ade60f5e41db9f5b9ce4e9c8"
           },
           {
             "host": "www.sofmap.com",
             "method": "http",
-            "observed_at": "2026-12-13T14:16:13.479200+00:00",
+            "observed_at": "2026-12-14T07:23:26.547634+00:00",
             "retry_after": {
               "kind": "absent"
             },
@@ -1287,18 +1279,7 @@
           {
             "host": "www.sofmap.com",
             "method": "http",
-            "observed_at": "2026-12-13T14:16:15.093655+00:00",
-            "retry_after": {
-              "kind": "absent"
-            },
-            "status": 403,
-            "url_sha256": "2d34f993b47bffbe73c8cf5b74decc5a3a706dfd5151be8bb6f3ab9fcaf6dc4d"
-          },
-          {
-            "host": "www.sofmap.com",
-            "host_retry_at_epoch_seconds": 1797171677.3027177,
-            "method": "http",
-            "observed_at": "2026-12-13T14:16:17.302729+00:00",
+            "observed_at": "2026-12-14T07:23:28.331781+00:00",
             "retry_after": {
               "kind": "absent"
             },
@@ -1307,85 +1288,96 @@
           },
           {
             "host": "www.sofmap.com",
+            "host_retry_at_epoch_seconds": 1797233310.395179,
             "method": "http",
-            "observed_at": "2026-12-13T14:21:41.735066+00:00",
+            "observed_at": "2026-12-14T07:23:30.395190+00:00",
             "retry_after": {
               "kind": "absent"
             },
             "status": 403,
-            "url_sha256": "e463b74b0976b1df798f64cb062f194fe04b1cecacfbb52b41e58d679490179f"
+            "url_sha256": "f5ec3df15206d0ab8c07d431850595731a5a892f87622f721e2642aaba8e51d8"
           },
           {
             "host": "www.sofmap.com",
             "method": "http",
-            "observed_at": "2026-12-13T14:21:43.434444+00:00",
+            "observed_at": "2026-12-14T07:28:59.759947+00:00",
             "retry_after": {
               "kind": "absent"
             },
             "status": 403,
-            "url_sha256": "a1e504076ebaf9b14bfd4b812bf9aa05135865481cafee94c37da91503f37f67"
-          },
-          {
-            "host": "www.sofmap.com",
-            "host_retry_at_epoch_seconds": 1797172004.8695729,
-            "method": "http",
-            "observed_at": "2026-12-13T14:21:44.869582+00:00",
-            "retry_after": {
-              "kind": "absent"
-            },
-            "status": 403,
-            "url_sha256": "beca132fbc6c967b397bda7b44179b0836323332fbc57beaa69b404dfdd143be"
+            "url_sha256": "21cef6e1ce670f17f7f6d5c5f9462d03ae9e4ff54a6d5c4c602b7a2086f04ef6"
           },
           {
             "host": "www.sofmap.com",
             "method": "http",
-            "observed_at": "2026-12-13T14:35:58.397974+00:00",
+            "observed_at": "2026-12-14T07:29:01.715371+00:00",
             "retry_after": {
               "kind": "absent"
             },
             "status": 403,
-            "url_sha256": "e23bfc77560b6db310176bec21c8e9417f6d6acb152f2024880651cf46d493a6"
+            "url_sha256": "5996b9cbc770747d33c058891fe0019f9b55e39d16e096abefdc845e2b471dc1"
+          },
+          {
+            "host": "www.sofmap.com",
+            "host_retry_at_epoch_seconds": 1797233643.7660332,
+            "method": "http",
+            "observed_at": "2026-12-14T07:29:03.766047+00:00",
+            "retry_after": {
+              "kind": "absent"
+            },
+            "status": 403,
+            "url_sha256": "13bd297bfbec8d50cc071d853fd44c0636c8d9825cc24d464b29f07d969dbf52"
           },
           {
             "host": "www.sofmap.com",
             "method": "http",
-            "observed_at": "2026-12-13T14:35:59.814943+00:00",
+            "observed_at": "2026-12-14T07:34:25.771586+00:00",
             "retry_after": {
               "kind": "absent"
             },
             "status": 403,
-            "url_sha256": "740596b838d2456299b393fd5121f72bf084c968dbb1ccbbc7ce1110a40bd539"
+            "url_sha256": "802f151262f3199d4f3f0e2777757ebcc06cb97a210eb0e56a03ac6d5cec6c0d"
           },
           {
             "host": "www.sofmap.com",
-            "host_retry_at_epoch_seconds": 1797172862.8947692,
             "method": "http",
-            "observed_at": "2026-12-13T14:36:02.894780+00:00",
+            "observed_at": "2026-12-14T07:34:27.504067+00:00",
             "retry_after": {
               "kind": "absent"
             },
             "status": 403,
-            "url_sha256": "86803df37bc137508e356b0f4bc6d93e4de88c08afb4acc3645379f6228ca609"
+            "url_sha256": "2ac59df3a307811a8fa19bfa02b772844a5b00a4f3835a7cff77cf217d3da69c"
+          },
+          {
+            "host": "www.sofmap.com",
+            "host_retry_at_epoch_seconds": 1797233969.509903,
+            "method": "http",
+            "observed_at": "2026-12-14T07:34:29.509914+00:00",
+            "retry_after": {
+              "kind": "absent"
+            },
+            "status": 403,
+            "url_sha256": "a9512cc20a53cd18e3bdaef073ab54914088a840b48f0ec500bc0f36fb0728c5"
           }
         ],
-        "omitted_failure_samples": 75,
+        "omitted_failure_samples": 78,
         "response_status_counts": {
           "browser": {},
           "http": {
-            "200": 92,
-            "403": 87
+            "200": 59,
+            "403": 90
           }
         },
-        "run_id": "49114910145-1",
+        "run_id": "49226716396-1",
         "scope": "current_client_instance; redirects_and_browser_subresources_excluded",
-        "started_at": "2026-12-13T14:07:33.787335+00:00"
+        "started_at": "2026-12-14T07:09:02.197202+00:00"
       },
-      "run_id": "49114910145-1",
+      "run_id": "49226716396-1",
       "status": "partial",
       "transport_diagnostic": null
     },
     "tsukumo": {
-      "checkpoint_at": "2026-12-13T14:08:28.040895+00:00",
+      "checkpoint_at": "2026-12-14T07:09:40.011257+00:00",
       "discovery_gaps": [],
       "errors": [],
       "http_evidence": {
@@ -1402,11 +1394,11 @@
             "200": 4
           }
         },
-        "run_id": "49114910145-1",
+        "run_id": "49226716396-1",
         "scope": "current_client_instance; redirects_and_browser_subresources_excluded",
-        "started_at": "2026-12-13T14:08:10.495841+00:00"
+        "started_at": "2026-12-14T07:09:24.126049+00:00"
       },
-      "run_id": "49114910145-1",
+      "run_id": "49226716396-1",
       "status": "complete",
       "transport_diagnostic": {
         "baseline": {
