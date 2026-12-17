@@ -1,15 +1,15 @@
 {
-  "active_complete_stores": 3,
+  "active_complete_stores": 2,
   "active_store_count": 5,
-  "collection_completion_rate": 0.3,
+  "collection_completion_rate": 0.2,
   "comparison_planning": {
     "by_status": {
-      "candidate_ineligible": 277,
-      "comparator_backoff": 111,
-      "no_known_comparator": 106,
-      "planned": 80
+      "candidate_ineligible": 72,
+      "comparator_backoff": 7,
+      "no_known_comparator": 16,
+      "planned": 18
     },
-    "candidates": 574,
+    "candidates": 113,
     "confirm_budget": {
       "ark": 720,
       "dospara": 720,
@@ -23,29 +23,28 @@
       "sofmap": 180
     },
     "explore_requests": {
-      "ark": 180,
+      "ark": 32,
       "dospara": 0,
-      "koubou": 24,
-      "sofmap": 166
+      "koubou": 14,
+      "sofmap": 28
     },
     "optional": {
       "by_state": {
-        "confirmed_this_run": 1,
-        "mandatory_not_ready": 10,
-        "to_verify": 7
+        "mandatory_not_ready": 6,
+        "to_verify": 5
       },
       "confirm_budget": {
         "tsukumo": 360
       },
       "reserved_requests": {
-        "tsukumo": 7
+        "tsukumo": 5
       }
     },
     "reserved_requests": {
-      "ark": 33,
+      "ark": 6,
       "dospara": 0,
-      "koubou": 53,
-      "sofmap": 31
+      "koubou": 28,
+      "sofmap": 7
     }
   },
   "comparison_scope": {
@@ -81,7 +80,7 @@
     },
     "version": 2
   },
-  "complete_stores": 3,
+  "complete_stores": 2,
   "decision_criteria_version": 3,
   "delivery_guarantee": "at_least_once_best_effort; publication_and_delivery_are_distinct",
   "excluded_stores": [
@@ -98,11 +97,11 @@
     "validation": "validation.json"
   },
   "full_rescan_needed": false,
-  "generated_at": "2026-12-17T00:16:17.232077+00:00",
+  "generated_at": "2026-12-17T06:45:27.010642+00:00",
   "mode": "parallel_validation",
   "monitored_store_count": 10,
   "notification_count": 0,
-  "review_count": 618,
+  "review_count": 116,
   "route_counts": {
     "active_direct_stores": 5,
     "paused_stores": 5
@@ -321,15 +320,15 @@
     }
   },
   "run": {
-    "elapsed_seconds": 4208.3934481589995,
+    "elapsed_seconds": 3264.637585377,
     "plan_summary": {
       "by_status": {
-        "candidate_ineligible": 277,
-        "comparator_backoff": 111,
-        "no_known_comparator": 106,
-        "planned": 80
+        "candidate_ineligible": 72,
+        "comparator_backoff": 7,
+        "no_known_comparator": 16,
+        "planned": 18
       },
-      "candidates": 574,
+      "candidates": 113,
       "confirm_budget": {
         "ark": 720,
         "dospara": 720,
@@ -343,29 +342,28 @@
         "sofmap": 180
       },
       "explore_requests": {
-        "ark": 180,
+        "ark": 32,
         "dospara": 0,
-        "koubou": 24,
-        "sofmap": 166
+        "koubou": 14,
+        "sofmap": 28
       },
       "optional": {
         "by_state": {
-          "confirmed_this_run": 1,
-          "mandatory_not_ready": 10,
-          "to_verify": 7
+          "mandatory_not_ready": 6,
+          "to_verify": 5
         },
         "confirm_budget": {
           "tsukumo": 360
         },
         "reserved_requests": {
-          "tsukumo": 7
+          "tsukumo": 5
         }
       },
       "reserved_requests": {
-        "ark": 33,
+        "ark": 6,
         "dospara": 0,
-        "koubou": 53,
-        "sofmap": 31
+        "koubou": 28,
+        "sofmap": 7
       }
     },
     "stage_results": {
@@ -407,73 +405,43 @@
       },
       "tsukumo": {
         "discovery": {
-          "ack_commit": "3647dba79a9e8982b7eccd322a96fa7460cf968f",
-          "code_fingerprint": "b1fd0ddd097d5dd522508f7f3ebc53ab2a96a59f50d5a4695d90727ebea9df0d",
-          "code_sha": "8bbdf28a5d247a4ae25ff1e8f313edb26c4500d9",
-          "counters": {
-            "no_response": 0,
-            "ordinary_attempted": 435,
-            "ordinary_succeeded": 433,
-            "refusal": 0,
-            "requests": 436
-          },
-          "echo_commit": "74ff11acaf715d1b4c1bb8e2ef2533558da81595",
           "executor": "satellite",
-          "outcome": "stopped:deadline",
-          "reason": "deadline",
-          "received_at": "2026-12-16T23:44:48.864458+00:00",
-          "result_commit": "8608f8442624bd1457c7cc326600bcc102fd6913",
-          "status": "stopped:deadline",
-          "ticket_commit": "7c05ace15461e8f552c19c4b3b17c7cf992c8f2f"
+          "outcome": "satellite_absent",
+          "reason": null,
+          "status": "satellite_absent",
+          "ticket_commit": "8a9ca11f2d585ffc9fe3b0a2fc5f3ed4da4beedf"
         },
         "verification": {
-          "ack_commit": "1475591d033a7b16931fdd7bd65844c2c5d1a1cd",
-          "code_fingerprint": "b1fd0ddd097d5dd522508f7f3ebc53ab2a96a59f50d5a4695d90727ebea9df0d",
-          "code_sha": "8bbdf28a5d247a4ae25ff1e8f313edb26c4500d9",
-          "counters": {
-            "no_response": 0,
-            "ordinary_attempted": 7,
-            "ordinary_succeeded": 7,
-            "refusal": 0,
-            "requests": 7
-          },
-          "echo_commit": "485422b6358057457e482f8b491cda0cdfea5be4",
           "executor": "satellite",
-          "outcome": "completed",
-          "reason": null,
-          "received_at": "2026-12-16T23:47:50.291039+00:00",
-          "result_commit": "90689793e9942a4662825c71f1caed2c8d34a848",
-          "status": "completed",
-          "ticket_commit": "8990e9730ef33259e59d57572192b9ad57c48d46"
+          "status": "skipped:discovery_not_accepted"
         }
       }
     },
-    "started_at": "2026-12-16T23:06:09.319559+00:00"
+    "started_at": "2026-12-17T05:51:02.802028+00:00"
   },
-  "run_id": "49927071387-1",
+  "run_id": "49986416560-1",
   "run_outcome": {
     "confirmed_empty_results": 0,
-    "current_observations": 651,
+    "current_observations": 145,
     "reasons": [],
     "stores_with_current_results": [
       "dospara",
       "ark",
-      "tsukumo",
       "sofmap",
       "koubou"
     ],
     "successful": true
   },
   "run_provenance": {
-    "api_url": "https://api.github.com/repos/chijimi33/pc-sale-monitor/actions/runs/49927071387",
+    "api_url": "https://api.github.com/repos/chijimi33/pc-sale-monitor/actions/runs/49986416560",
     "attempt": 1,
-    "checked_at": "2026-12-16T23:06:04.682778+00:00",
-    "created_at": "2026-12-16T23:01:37Z",
+    "checked_at": "2026-12-17T05:50:57.146379+00:00",
+    "created_at": "2026-12-17T05:46:48Z",
     "event": "schedule",
     "head_sha": "8bbdf28a5d247a4ae25ff1e8f313edb26c4500d9",
     "max_attempt": 1,
     "repository": "chijimi33/pc-sale-monitor",
-    "run_id": "49927071387",
+    "run_id": "49986416560",
     "source": "github_actions_api",
     "workflow_path": ".github/workflows/monitor.yml"
   },
@@ -621,7 +589,7 @@
     "ark": {
       "access_block": null,
       "access_retry_after": {},
-      "checkpoint_at": "2026-12-16T23:46:27.850970+00:00",
+      "checkpoint_at": "2026-12-17T06:31:13.253313+00:00",
       "collection_deadline": null,
       "comparison_no_results": 0,
       "comparison_refresh": {
@@ -661,7 +629,7 @@
         "by_reason": {},
         "count": 0,
         "next_retry_at": null,
-        "run_id": "49927071387-1"
+        "run_id": "49986416560-1"
       },
       "diagnostic_request_count": null,
       "discovery_gaps": [
@@ -699,9 +667,9 @@
           "browser": {},
           "http": {}
         },
-        "run_id": "49927071387-1",
+        "run_id": "49986416560-1",
         "scope": "current_client_instance; redirects_and_browser_subresources_excluded",
-        "started_at": "2026-12-16T23:46:18.263785+00:00",
+        "started_at": "2026-12-17T06:31:10.304105+00:00",
         "status": "current"
       },
       "known_offers": 2052,
@@ -750,33 +718,33 @@
         "wait_seconds": 0
       },
       "retry_after_epoch_seconds": {},
-      "run_id": "49927071387-1",
+      "run_id": "49986416560-1",
       "scheduler": {
-        "comparison_cursor": 1,
+        "comparison_cursor": 3,
         "coverage_cursor_by_group": {
           "comparison:other": 0,
-          "comparison:requested": 0,
-          "discovery": 0,
-          "sale": 3
+          "comparison:requested": 2,
+          "discovery": 2,
+          "sale": 2
         },
         "cursor": 3,
         "retry_cursor_by_group": {
           "comparison:other": 1,
-          "comparison:requested": 1,
-          "discovery": 3,
-          "sale": 0
+          "comparison:requested": 3,
+          "discovery": 1,
+          "sale": 3
         },
         "selected_by_attempt_kind": {
-          "first_attempt_this_run": 1788
+          "first_attempt_this_run": 1687
         },
         "selected_by_coverage_policy": {
-          "least_recent_attempt": 447,
-          "oldest_pending": 1341
+          "least_recent_attempt": 421,
+          "oldest_pending": 1266
         },
         "selected_by_lane": {
-          "comparison": 115,
+          "comparison": 22,
           "discovery": 2,
-          "sale": 1671
+          "sale": 1663
         }
       },
       "source_metadata": null,
@@ -921,7 +889,7 @@
     "dospara": {
       "access_block": null,
       "access_retry_after": {},
-      "checkpoint_at": "2026-12-16T23:10:24.435974+00:00",
+      "checkpoint_at": "2026-12-17T05:55:18.889464+00:00",
       "collection_deadline": null,
       "comparison_no_results": 0,
       "comparison_refresh": {
@@ -951,11 +919,11 @@
         "by_reason": {},
         "count": 0,
         "next_retry_at": null,
-        "run_id": "49927071387-1"
+        "run_id": "49986416560-1"
       },
       "diagnostic_request_count": null,
       "discovery_gaps": [],
-      "eligible_offers": 20,
+      "eligible_offers": 19,
       "errors": [],
       "flyer": null,
       "http_evidence": {
@@ -967,12 +935,12 @@
         "response_status_counts": {
           "browser": {},
           "http": {
-            "200": 114
+            "200": 113
           }
         },
-        "run_id": "49927071387-1",
+        "run_id": "49986416560-1",
         "scope": "current_client_instance; redirects_and_browser_subresources_excluded",
-        "started_at": "2026-12-16T23:06:28.640212+00:00",
+        "started_at": "2026-12-17T05:51:21.831201+00:00",
         "status": "current"
       },
       "known_offers": 302,
@@ -1013,7 +981,7 @@
       "pending_count": 0,
       "pending_over_24h": 0,
       "rate_limit_spacing_seconds": {},
-      "request_count": 115,
+      "request_count": 114,
       "request_count_scope": "collection_http_attempts_plus_browser_navigations; diagnostic_requests_and_browser_subresources_excluded",
       "retry_activity": {
         "recovered_tasks": 0,
@@ -1021,7 +989,7 @@
         "wait_seconds": 0
       },
       "retry_after_epoch_seconds": {},
-      "run_id": "49927071387-1",
+      "run_id": "49986416560-1",
       "scheduler": {
         "coverage_cursor_by_group": {
           "discovery": 2,
@@ -1185,9 +1153,9 @@
     "koubou": {
       "access_block": null,
       "access_retry_after": {},
-      "checkpoint_at": "2026-12-17T00:08:03.919148+00:00",
+      "checkpoint_at": "2026-12-17T06:45:26.561766+00:00",
       "collection_deadline": null,
-      "comparison_no_results": 12,
+      "comparison_no_results": 7,
       "comparison_refresh": {
         "existing_queue_policy": "retained_with_original_age_and_attempts",
         "historical_offer_policy": "retained_not_current_without_new_observation",
@@ -1215,21 +1183,33 @@
         "run_id": "48630402060-1",
         "status": "stale"
       },
-      "comparison_search_pages": 12,
-      "current_offers": 173,
+      "comparison_search_pages": 7,
+      "current_offers": 105,
       "cycle_complete": false,
       "deferred_failures": {
         "by_reason": {
           "http_404": 72
         },
         "count": 72,
-        "next_retry_at": "2026-12-17T03:02:08.008164+00:00",
-        "run_id": "49927071387-1"
+        "next_retry_at": "2026-12-17T19:43:13.146330+00:00",
+        "run_id": "49986416560-1"
       },
       "diagnostic_request_count": null,
       "discovery_gaps": [],
-      "eligible_offers": 76,
-      "errors": [],
+      "eligible_offers": 26,
+      "errors": [
+        {
+          "affected_tasks": 45,
+          "distinct_urls": 45,
+          "example_urls": [
+            "https://www.pc-koubou.jp/products/detail.php?product_id=1161910",
+            "https://www.pc-koubou.jp/products/detail.php?product_id=1153444",
+            "https://www.pc-koubou.jp/products/detail.php?product_id=1268130"
+          ],
+          "reason": "http_404",
+          "url": null
+        }
+      ],
       "flyer": {
         "assets": [
           {
@@ -1292,55 +1272,55 @@
             "200": 23
           },
           "http": {
-            "200": 65
+            "200": 35
           }
         },
-        "run_id": "49927071387-1",
+        "run_id": "49986416560-1",
         "scope": "current_client_instance; redirects_and_browser_subresources_excluded",
-        "started_at": "2026-12-16T23:46:18.165591+00:00",
+        "started_at": "2026-12-17T06:31:10.205377+00:00",
         "status": "current"
       },
       "known_offers": 946,
-      "list_pages": 15,
+      "list_pages": 10,
       "listed_candidates": 96,
       "mandatory_field_coverage": {
         "condition": {
-          "known": 173,
-          "total": 173
+          "known": 105,
+          "total": 105
         },
         "evidence": {
-          "known": 119,
-          "total": 173
+          "known": 54,
+          "total": 105
         },
         "identity": {
-          "known": 125,
-          "total": 173
+          "known": 57,
+          "total": 105
         },
         "price": {
-          "known": 125,
-          "total": 173
+          "known": 57,
+          "total": 105
         },
         "seller": {
-          "known": 173,
-          "total": 173
+          "known": 105,
+          "total": 105
         },
         "shipping": {
-          "known": 112,
-          "total": 173
+          "known": 46,
+          "total": 105
         },
         "stock": {
-          "known": 173,
-          "total": 173
+          "known": 104,
+          "total": 105
         }
       },
       "oldest_pending_at": "2026-09-25T04:55:38.188975+00:00",
       "pending_by_type": {
-        "product:sale": 243
+        "product:sale": 286
       },
-      "pending_count": 243,
+      "pending_count": 286,
       "pending_over_24h": 72,
       "rate_limit_spacing_seconds": {},
-      "request_count": 246,
+      "request_count": 216,
       "request_count_scope": "collection_http_attempts_plus_browser_navigations; diagnostic_requests_and_browser_subresources_excluded",
       "retry_activity": {
         "recovered_tasks": 0,
@@ -1348,33 +1328,33 @@
         "wait_seconds": 0
       },
       "retry_after_epoch_seconds": {},
-      "run_id": "49927071387-1",
+      "run_id": "49986416560-1",
       "scheduler": {
-        "comparison_cursor": 1,
+        "comparison_cursor": 0,
         "coverage_cursor_by_group": {
           "comparison:other": 3,
-          "comparison:requested": 3,
-          "discovery": 1,
-          "sale": 0
+          "comparison:requested": 2,
+          "discovery": 0,
+          "sale": 3
         },
         "cursor": 3,
         "retry_cursor_by_group": {
           "comparison:other": 1,
-          "comparison:requested": 3,
-          "discovery": 3,
-          "sale": 1
+          "comparison:requested": 2,
+          "discovery": 2,
+          "sale": 0
         },
         "selected_by_attempt_kind": {
-          "first_attempt_this_run": 189
+          "first_attempt_this_run": 161
         },
         "selected_by_coverage_policy": {
-          "least_recent_attempt": 48,
-          "oldest_pending": 141
+          "least_recent_attempt": 40,
+          "oldest_pending": 121
         },
         "selected_by_lane": {
-          "comparison": 65,
+          "comparison": 35,
           "discovery": 3,
-          "sale": 121
+          "sale": 123
         }
       },
       "source_metadata": null,
@@ -1385,9 +1365,9 @@
     "sofmap": {
       "access_block": null,
       "access_retry_after": {},
-      "checkpoint_at": "2026-12-17T00:16:17.048890+00:00",
+      "checkpoint_at": "2026-12-17T06:35:55.170237+00:00",
       "collection_deadline": null,
-      "comparison_no_results": 25,
+      "comparison_no_results": 6,
       "comparison_refresh": {
         "existing_queue_policy": "retained_with_original_age_and_attempts",
         "historical_offer_policy": "retained_not_current_without_new_observation",
@@ -1415,37 +1395,37 @@
         "run_id": "42970513882-1",
         "status": "stale"
       },
-      "comparison_search_pages": 35,
-      "current_offers": 22,
+      "comparison_search_pages": 6,
+      "current_offers": 12,
       "cycle_complete": false,
       "deferred_failures": {
         "by_reason": {
-          "page_access_restricted": 312,
+          "page_access_restricted": 314,
           "product_error_page": 38,
           "product_service_unavailable": 1
         },
-        "count": 351,
-        "next_retry_at": "2026-12-16T23:35:08.624934+00:00",
-        "run_id": "49927071387-1"
+        "count": 353,
+        "next_retry_at": "2026-12-17T07:07:55.767436+00:00",
+        "run_id": "49986416560-1"
       },
       "diagnostic_request_count": null,
       "discovery_gaps": [],
       "eligible_offers": 0,
       "errors": [
         {
-          "affected_tasks": 74,
-          "distinct_urls": 74,
+          "affected_tasks": 47,
+          "distinct_urls": 47,
           "example_urls": [
-            "https://www.sofmap.com/product_detail.aspx?sku=102441674",
-            "https://www.sofmap.com/product_detail.aspx?sku=100823640",
-            "https://www.sofmap.com/product_detail.aspx?sku=102077355"
+            "https://www.sofmap.com/product_detail.aspx?sku=101891611",
+            "https://www.sofmap.com/product_detail.aspx?sku=102046378",
+            "https://www.sofmap.com/product_detail.aspx?sku=22143176"
           ],
           "reason": "page_access_restricted",
           "url": null
         },
         {
-          "affected_tasks": 4,
-          "distinct_urls": 4,
+          "affected_tasks": 8,
+          "distinct_urls": 8,
           "example_urls": [
             "https://www.sofmap.com/search_result.aspx?keyword=%E3%83%89%E3%82%B9%E3%83%91%E3%83%A9%E3%82%BB%E3%83%AC%E3%82%AF%E3%83%88+D4N3200-16G1A2+%28SODIMM+DDR4+PC4-25600+16GB%29",
             "https://www.sofmap.com/search_result.aspx?keyword=ASUS+ROG+Rapture+GT-BE19000AI+%28%E3%83%88%E3%83%A9%E3%82%A4%E3%83%90%E3%83%B3%E3%83%89%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29",
@@ -1453,113 +1433,104 @@
           ],
           "reason": "comparison_search_response_unverified",
           "url": null
-        },
-        {
-          "affected_tasks": 12,
-          "distinct_urls": 12,
-          "example_urls": [
-            "https://www.sofmap.com/search_result.aspx?keyword=4974305234834",
-            "https://www.sofmap.com/search_result.aspx?keyword=2026120400146",
-            "https://www.sofmap.com/search_result.aspx?keyword=0409093082014"
-          ],
-          "reason": "http_403",
-          "url": null
         }
       ],
       "flyer": null,
       "http_evidence": {
         "exception_counts": {
           "browser": {},
-          "http": {}
+          "http": {
+            "TimeoutError": 1
+          }
         },
-        "failure_observations": 38,
+        "failure_observations": 4,
         "response_status_counts": {
           "browser": {},
           "http": {
-            "200": 92,
-            "403": 38
+            "200": 25,
+            "403": 3
           }
         },
-        "run_id": "49927071387-1",
+        "run_id": "49986416560-1",
         "scope": "current_client_instance; redirects_and_browser_subresources_excluded",
-        "started_at": "2026-12-16T23:46:18.273583+00:00",
+        "started_at": "2026-12-17T06:31:10.312960+00:00",
         "status": "current"
       },
-      "known_offers": 1320,
-      "list_pages": 73,
-      "listed_candidates": 45,
+      "known_offers": 1322,
+      "list_pages": 15,
+      "listed_candidates": 33,
       "mandatory_field_coverage": {
         "condition": {
-          "known": 21,
-          "total": 22
+          "known": 12,
+          "total": 12
         },
         "evidence": {
-          "known": 21,
-          "total": 22
+          "known": 12,
+          "total": 12
         },
         "identity": {
-          "known": 22,
-          "total": 22
+          "known": 12,
+          "total": 12
         },
         "price": {
-          "known": 22,
-          "total": 22
+          "known": 12,
+          "total": 12
         },
         "seller": {
-          "known": 22,
-          "total": 22
+          "known": 12,
+          "total": 12
         },
         "shipping": {
           "known": 0,
-          "total": 22
+          "total": 12
         },
         "stock": {
-          "known": 22,
-          "total": 22
+          "known": 12,
+          "total": 12
         }
       },
       "oldest_pending_at": "2026-09-21T15:06:12.461215+00:00",
       "pending_by_type": {
-        "product:sale": 384
+        "product:sale": 381
       },
-      "pending_count": 384,
-      "pending_over_24h": 357,
+      "pending_count": 381,
+      "pending_over_24h": 358,
       "rate_limit_spacing_seconds": {},
-      "request_count": 191,
+      "request_count": 93,
       "request_count_scope": "collection_http_attempts_plus_browser_navigations; diagnostic_requests_and_browser_subresources_excluded",
       "retry_activity": {
-        "recovered_tasks": 5,
+        "recovered_tasks": 8,
         "retries_started": 0,
-        "wait_seconds": 1196.4379615783691
+        "wait_seconds": 0
       },
       "retry_after_epoch_seconds": {},
-      "run_id": "49927071387-1",
+      "run_id": "49986416560-1",
       "scheduler": {
-        "comparison_cursor": 1,
+        "comparison_cursor": 0,
         "coverage_cursor_by_group": {
           "comparison:other": 1,
-          "comparison:requested": 3,
-          "discovery": 1,
+          "comparison:requested": 2,
+          "discovery": 0,
           "sale": 1
         },
         "cursor": 3,
         "retry_cursor_by_group": {
           "comparison:other": 2,
-          "comparison:requested": 0,
-          "discovery": 0,
+          "comparison:requested": 3,
+          "discovery": 3,
           "sale": 3
         },
         "selected_by_attempt_kind": {
-          "first_attempt_this_run": 199
+          "first_attempt_this_run": 90
         },
         "selected_by_coverage_policy": {
-          "least_recent_attempt": 49,
-          "oldest_pending": 150
+          "least_recent_attempt": 23,
+          "oldest_pending": 67
         },
         "selected_by_lane": {
-          "comparison": 143,
+          "comparison": 35,
           "discovery": 3,
-          "sale": 53
+          "sale": 52
         }
       },
       "source_metadata": null,
@@ -1604,7 +1575,7 @@
         "status": "stale"
       },
       "comparison_search_pages": 0,
-      "current_offers": 428,
+      "current_offers": 0,
       "cycle_complete": false,
       "deferred_failures": {
         "by_reason": {},
@@ -1614,7 +1585,7 @@
       },
       "diagnostic_request_count": null,
       "discovery_gaps": [],
-      "eligible_offers": 235,
+      "eligible_offers": 0,
       "errors": [],
       "flyer": null,
       "http_evidence": {
@@ -1632,39 +1603,39 @@
         "run_id": "49927071387-1",
         "scope": "current_client_instance; redirects_and_browser_subresources_excluded",
         "started_at": "2026-12-16T23:46:59.379687+00:00",
-        "status": "current"
+        "status": "stale"
       },
       "known_offers": 2755,
       "list_pages": 11,
       "listed_candidates": 210,
       "mandatory_field_coverage": {
         "condition": {
-          "known": 428,
-          "total": 428
+          "known": 0,
+          "total": 0
         },
         "evidence": {
-          "known": 392,
-          "total": 428
+          "known": 0,
+          "total": 0
         },
         "identity": {
-          "known": 428,
-          "total": 428
+          "known": 0,
+          "total": 0
         },
         "price": {
-          "known": 428,
-          "total": 428
+          "known": 0,
+          "total": 0
         },
         "seller": {
-          "known": 428,
-          "total": 428
+          "known": 0,
+          "total": 0
         },
         "shipping": {
-          "known": 428,
-          "total": 428
+          "known": 0,
+          "total": 0
         },
         "stock": {
-          "known": 427,
-          "total": 428
+          "known": 0,
+          "total": 0
         }
       },
       "oldest_pending_at": "2026-12-16T15:31:15.727193+00:00",
@@ -1674,7 +1645,7 @@
       "pending_count": 567,
       "pending_over_24h": 0,
       "rate_limit_spacing_seconds": {},
-      "request_count": 444,
+      "request_count": null,
       "request_count_scope": "collection_http_attempts_plus_browser_navigations; diagnostic_requests_and_browser_subresources_excluded",
       "retry_activity": {
         "recovered_tasks": 0,
@@ -1712,7 +1683,7 @@
         }
       },
       "source_metadata": null,
-      "status": "complete",
+      "status": "job_missing",
       "transport_retry_after": {},
       "waiting_dependencies": []
     },
